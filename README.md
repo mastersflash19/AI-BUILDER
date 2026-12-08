@@ -1,4 +1,4 @@
-<img width="1920" height="1020" alt="Screenshot 2026-12-08 131638" src="https://github.com/user-attachments/assets/181f535a-1c39-488f-8948-614a9173bffb" />
+
 # 🍖 Event Planner RAG Bot
 
 An AI-powered document assistant that allows users to upload event plans (like a Braai shopping list) and ask questions about costs, quantities, and supplies. The bot provides grounded answers with direct citations to the original text.
