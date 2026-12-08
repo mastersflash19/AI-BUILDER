@@ -1,0 +1,65 @@
+* NOVATECH EMPLOYEE HANDBOOK (TEST DOCUMENT)�
+* ��
+* 1. COMPANY OVERVIEW�
+* NovaTech Solutions was founded in 2017 by Dr. Amara Okafor and Liam Chen.�
+* The company is headquartered in Cape Town, South Africa, with a secondary�
+* office in Nairobi, Kenya. NovaTech employs 214 people as of March 2026.�
+* ��
+* 2. WORKING HOURS�
+* Standard working hours are 09:00 to 17:30, Monday to Friday.�
+* The company operates a hybrid model: employees must be in the office�
+* at least 3 days per week. Friday is always a remote day for all staff.�
+* ��
+* 3. LEAVE POLICY�
+* - Annual leave: 22 working days per year.�
+* - Sick leave: 10 days per year, no doctor's note required for absences�
+* � of 2 days or fewer.�
+* - Parental leave: 4 months fully paid for primary caregivers,�
+* � 6 weeks for secondary caregivers.�
+* - Leave requests must be submitted via the PeopleHub portal at least�
+* � 14 days in advance, except for sick leave.�
+* ��
+* 4. EXPENSES�
+* Employees may claim up to R1,200 per month for home internet.�
+* Meal expenses during business travel are capped at R450 per day.�
+* Receipts must be uploaded within 30 days of the expense.�
+* Expense approvals are handled by Fatima Diallo in the Finance team.�
+* ��
+* 5. IT AND SECURITY�
+* - Company laptops must use two-factor authentication on all accounts.�
+* - Passwords must be rotated every 90 days.�
+* - The internal VPN is called NovaTunnel.�
+* - USB storage devices are prohibited without written approval from�
+* � the Security team.�
+* - Security incidents must be reported to security@novatech.example�
+* � within 1 hour of discovery.�
+* ��
+* 6. MEETING ROOMS�
+* The largest meeting room is "Table Mountain", which seats 18 people�
+* and has an 85-inch display. Smaller rooms are named after South African�
+* rivers: Orange, Vaal, and Limpopo. Rooms can be booked through�
+* the CalSync tool.�
+* ��
+* 7. TRAVEL�
+* Flights under 6 hours must be booked in economy class.�
+* Flights over 6 hours may be booked in premium economy with manager approval.�
+* The preferred airline partner is AirLink, and bookings go through the�
+* TravelDesk team.�
+* ��
+* 8. LEARNING BUDGET�
+* Each employee receives R15,000 per year for courses and certifications.�
+* Unused budget does not roll over to the next year.�
+* Requests are approved by the direct line manager and processed by�
+* HR coordinator Naledi Mokoena.�
+* ��
+* 9. NOTICE PERIOD�
+* - Employees in their first 3 months (probation): 1 week notice.�
+* - Employees with 1-3 years of service: 1 month notice.�
+* - Employees with more than 3 years of service: 2 months notice.�
+* ��
+* 10. CONTACT DIRECTORY�
+* - CEO: Dr. Amara Okafor - amara.okafor@novatech.example�
+* - CTO: Liam Chen - liam.chen@novatech.example�
+* - Head of People: Fatima Diallo - fatima.diallo@novatech.example�
+* - IT Support: helpdesk@novatech.example - extension 4400��
+

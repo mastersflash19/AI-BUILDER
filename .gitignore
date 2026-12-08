@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables / secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ChromaDB generated data (this gets rebuilt from documents, don't commit it)
+chroma_db/
+test_chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
