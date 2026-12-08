@@ -1,7 +1,7 @@
 
 # 🍖 Event Planner RAG Bot
 
-**🚀 [Try the Live App Here](https://ai-builder-bz2q8mevqgrpyiwgf5pebyk.streamlit.app/)**
+**🚀 [Try the Live App Here](https://ai-builder-bz2q8mevcgrpjywq5pebyk.streamlit.app/)**
 
 An AI-powered document assistant that allows users to upload event plans (like a Braai shopping list) and ask questions about costs, quantities, and supplies. The bot provides grounded answers with direct citations to the original text.
 
