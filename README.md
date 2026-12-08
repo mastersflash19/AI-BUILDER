@@ -18,7 +18,7 @@ An AI-powered document assistant that allows users to upload event plans (like a
 * **Backend:** Python
 
 ## 📸 Screenshot
-*(Drag and drop your screenshot right here!)*
+
 <img width="1920" height="1020" alt="Screenshot 2026-12-08 131638" src="https://github.com/user-attachments/assets/559143df-f02e-483a-b156-5a88711acbaa" />
 <img width="943" height="592" alt="Screenshot 2026-12-08 131719" src="https://github.com/user-attachments/assets/7e96a97c-8681-46c3-bfef-305b8c9e96fa" />
 <img width="1920" height="1020" alt="Screenshot 2026-12-08 131752" src="https://github.com/user-attachments/assets/530f4b2e-eded-4dfd-a62c-bb520d333fba" />
@@ -37,3 +37,19 @@ An AI-powered document assistant that allows users to upload event plans (like a
 1. Clone the repository:
    ```bash
    git clone https://github.com/mastersflash19/AI-BUILDER.git
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+3. Create a .env file in the root directory and add your Groq API key:
+   ```bash
+   GROQ_API_KEY=your_api_key_here
+1. Run the Streamlit app:
+   ```bash
+   streamlit run gui.py
+   
+## ⚠️ Limitations & Future Improvements
+While this bot is highly effective for answering questions, it has a few architectural limitations:
+* **Text-Only Support:** The current pipeline only supports `.txt` and `.md` files. It cannot natively parse PDFs, Word documents, or images.
+* **Context Window Limits:** If an uploaded document is massive, the LLM might be restricted by the token limit of the Groq API. 
+* **No Persistent Memory (Vector Store):** The ChromaDB vector store is currently stored in a local folder (`./chroma_db`). If deployed to a serverless platform (like Streamlit Cloud), the database resets when the app sleeps.
+* **No Conversation History in Prompting:** The bot answers each question based *only* on the document. It doesn't remember previous questions in the chat history (e.g., if you ask "How much is the meat?", and then ask "And the charcoal?", it might lose context of the conversation).
